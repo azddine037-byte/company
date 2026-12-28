@@ -37,7 +37,7 @@ html.locked #app{display:none}
   <div class="box">
     <div class="logo">شركة Azddine</div>
     <div class="sub">دخل الكود باش تحل المكتب</div>
-    <div class="dots" id="lockDots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="dots" id="lockDots"><i></i><i></i><i></i><i></i></div>
     <div class="err" id="lockErr"></div>
     <div class="pad" id="lockPad">
       <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
@@ -50,7 +50,7 @@ html.locked #app{display:none}
 </div>
 <script>
 (function(){
-  var HASH='8fqaf66y0xw0', KEY='azdc_ok', lock=document.getElementById('lock');
+  var HASH='1q16shom6g5c0', KEY='azdc_ok', lock=document.getElementById('lock');
   function cyrb53(str,seed){seed=seed||0;var h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;
     for(var i=0,ch;i<str.length;i++){ch=str.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677);}
     h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);
@@ -79,13 +79,13 @@ html.locked #app{display:none}
     err.textContent='';
     if(k==='clear'){buf='';render();return;}
     if(k==='del'){buf=buf.slice(0,-1);render();return;}
-    if(buf.length>=6)return;
+    if(buf.length>=4)return;
     buf+=k;render();
-    if(buf.length===6)setTimeout(check,110);
+    if(buf.length===4)setTimeout(check,110);
   });
   document.addEventListener('keydown',function(e){
     if(!lock||!lock.parentNode)return;
-    if(/^[0-9]$/.test(e.key)){if(buf.length<6){buf+=e.key;render();if(buf.length===6)setTimeout(check,110);}}
+    if(/^[0-9]$/.test(e.key)){if(buf.length<4){buf+=e.key;render();if(buf.length===4)setTimeout(check,110);}}
     else if(e.key==='Backspace'){buf=buf.slice(0,-1);render();}
   });
 })();
