@@ -2,8 +2,8 @@
   "meta": {
     "company": "شركة Azddine",
     "tagline": "مكتب المبيعات — كل موقع، كل منتج، كل تقرير",
-    "updated_at": "2026-12-28T19:05:00Z",
-    "updated_label": "28 دجنبر 2026 — 19:05 (UTC)",
+    "updated_at": "2026-12-28T19:25:00Z",
+    "updated_label": "28 دجنبر 2026 — 19:25 (UTC)",
     "currency": "$",
     "sales_total": 0,
     "sales_today": 0,
@@ -14,7 +14,6 @@
       "label": "1000 دولار ديال الأرباح قبل 30 يناير 2027"
     }
   },
-
   "sites": [
     {
       "id": "payhip",
@@ -92,7 +91,9 @@
       "fee": "عمولة Creative Market",
       "report": {
         "summary": "طلب فتح المتجر تصيفط، وهو فالمراجعة عندهم (3-4 أيام خدمة). حتى شي حاجة مازال ماشي منشورة.",
-        "done": ["تصيفط طلب فتح المتجر"],
+        "done": [
+          "تصيفط طلب فتح المتجر"
+        ],
         "waiting": "جواب Creative Market (3-4 أيام)",
         "next": "من بعد القبول: نرفع أول 3 منتجات"
       }
@@ -102,54 +103,110 @@
       "name": "Pinterest",
       "subtitle": "ترافيك مجاني",
       "url": "https://www.pinterest.com/azddine037/",
-      "status": "blocked",
-      "status_label": "مقفول مؤقتا",
-      "product_count": 17,
+      "status": "live",
+      "status_label": "خدام",
+      "product_count": 21,
       "product_label": "pin",
       "payout": "بلا فلوس — كيجيب الزوار للمتجر",
       "fee": "مجاني",
       "report": {
-        "summary": "17 pin فـ 5 لوحات (Vision Board 2027، Digital Planners، Printable Calendars، Planner Printables، Wall Art). الحساب تسد مؤقتا من Pinterest وطلب تبديل كلمة السر.",
+        "summary": "21 pin فـ 6 لوحات. الحساب تحل من بعد ما تبدلت كلمة السر بموافقتك، والنشر خدام من جديد.",
         "done": [
-          "نشر 17 pin فـ 5 لوحات",
+          "نشر 21 pin فـ 6 لوحات (لوحة جديدة: Baby Shower Games فيها 4 pins)",
+          "تبديل كلمة السر بموافقتك والدخول للحساب",
           "تأكيد الإيميل ديال الحساب"
         ],
-        "waiting": "موافقتك على تبديل كلمة السر باش ندخلو ونكملو",
-        "next": "من بعد الدخول: 3-5 pins فالنهار ماشي 10-15 باش ما يتسدش الحساب"
+        "waiting": "بلا حاجة — النشر خدام",
+        "next": "3-4 pins جدد فالنهار، والوصف كيتعمر بكتابة حرف بحرف باش يتقبل"
       }
     },
     {
       "id": "seo",
       "name": "موقع SEO",
       "subtitle": "ترافيك من جوجل",
-      "url": "",
-      "status": "building",
-      "status_label": "كنتبناه",
-      "product_count": 0,
+      "url": "https://azddine037-byte.github.io/printables/",
+      "status": "live",
+      "status_label": "خدام",
+      "product_count": 17,
       "product_label": "صفحة",
       "payout": "بلا فلوس — كيجيب الزوار",
       "fee": "مجاني",
       "report": {
-        "summary": "موقع مجاني بكلمات مفتاحية، صفحة لكل منتج. مازال ماشي منشور، كنبنيه دابا.",
-        "done": ["بدا البناء"],
-        "waiting": "النشر",
-        "next": "نشر 10 صفحات على الأقل، كل صفحة بكلمة مفتاحية وربط مع المنتج"
+        "summary": "موقع مجاني بكلمات مفتاحية: 17 صفحة، كل صفحة فيها منتج ووصف كيبان فجوجل. تصيفط لـ IndexNow.",
+        "done": [
+          "نشر 17 صفحة",
+          "تصيفط IndexNow لجوجل"
+        ],
+        "waiting": "جوجل يبدا يفهرس الصفحات",
+        "next": "نزيد صفحات بكلمات مفتاحية جديدة كل أسبوع"
       }
     }
   ],
-
   "products": [
-    { "name": "2027 Vision Board Kit", "price": 7.99, "url": "https://payhip.com/b/hTrji", "mirrors": [] },
-    { "name": "My 2027 on One Page", "price": 4.99, "url": "https://payhip.com/b/TcXHQ", "mirrors": [] },
-    { "name": "Baby Shower Games Bundle", "price": 9.99, "url": "https://payhip.com/b/1zM82", "mirrors": [] },
-    { "name": "The 2027 Planner", "price": 7.99, "url": "https://payhip.com/b/cIS3A", "mirrors": ["gumroad", "kofi"] },
-    { "name": "2027 Printable Calendar", "price": 4.99, "url": "https://payhip.com/b/nAMG0", "mirrors": ["gumroad", "kofi"] },
-    { "name": "The 2027 Goals Workbook", "price": 6.99, "url": "https://payhip.com/b/SZoel", "mirrors": ["gumroad", "kofi"] },
-    { "name": "Arabic Budget Planner", "price": 7.99, "url": "https://payhip.com/b/e6Lsd", "mirrors": [] },
-    { "name": "Large Print Coloring Book", "price": 4.99, "url": "https://payhip.com/b/GCZQ0", "mirrors": [] },
-    { "name": "The 2027 Complete Set", "price": 18.99, "url": "https://payhip.com/b/W5MsI", "mirrors": [] }
+    {
+      "name": "2027 Vision Board Kit",
+      "price": 7.99,
+      "url": "https://payhip.com/b/hTrji",
+      "mirrors": []
+    },
+    {
+      "name": "My 2027 on One Page",
+      "price": 4.99,
+      "url": "https://payhip.com/b/TcXHQ",
+      "mirrors": []
+    },
+    {
+      "name": "Baby Shower Games Bundle",
+      "price": 9.99,
+      "url": "https://payhip.com/b/1zM82",
+      "mirrors": []
+    },
+    {
+      "name": "The 2027 Planner",
+      "price": 7.99,
+      "url": "https://payhip.com/b/cIS3A",
+      "mirrors": [
+        "gumroad",
+        "kofi"
+      ]
+    },
+    {
+      "name": "2027 Printable Calendar",
+      "price": 4.99,
+      "url": "https://payhip.com/b/nAMG0",
+      "mirrors": [
+        "gumroad",
+        "kofi"
+      ]
+    },
+    {
+      "name": "The 2027 Goals Workbook",
+      "price": 6.99,
+      "url": "https://payhip.com/b/SZoel",
+      "mirrors": [
+        "gumroad",
+        "kofi"
+      ]
+    },
+    {
+      "name": "Arabic Budget Planner",
+      "price": 7.99,
+      "url": "https://payhip.com/b/e6Lsd",
+      "mirrors": []
+    },
+    {
+      "name": "Large Print Coloring Book",
+      "price": 4.99,
+      "url": "https://payhip.com/b/GCZQ0",
+      "mirrors": []
+    },
+    {
+      "name": "The 2027 Complete Set",
+      "price": 18.99,
+      "url": "https://payhip.com/b/W5MsI",
+      "mirrors": []
+    }
   ],
-
   "employees": [
     {
       "id": "e-payhip",
@@ -196,10 +253,10 @@
       "name": "أمين",
       "site_id": "pinterest",
       "role": "مسؤول Pinterest",
-      "status": "blocked",
-      "did": "نشر 17 pin فـ 5 لوحات، وأكد الإيميل.",
-      "waiting_on": "الحساب مقفول: خاص موافقتك على تبديل كلمة السر",
-      "next": "3-5 pins فالنهار من بعد الدخول"
+      "status": "working",
+      "did": "نشر 21 pin فـ 6 لوحات، منها 4 pins فلوحة Baby Shower Games الجديدة.",
+      "waiting_on": "بلا حاجة — الحساب خدام",
+      "next": "3-4 pins جدد فالنهار، الوصف كيتعمر بكتابة حرف بحرف"
     },
     {
       "id": "e-seo",
@@ -207,26 +264,49 @@
       "site_id": "seo",
       "role": "مسؤولة موقع SEO",
       "status": "working",
-      "did": "كتبت الكلمات المفتاحية وبدات صفحات الموقع.",
-      "waiting_on": "النشر",
-      "next": "10 صفحات، كل واحدة بكلمة مفتاحية وربط مع المنتج"
+      "did": "نشرت 17 صفحة وصيفطت IndexNow.",
+      "waiting_on": "جوجل يبدا يفهرس",
+      "next": "صفحات جديدة بكلمات مفتاحية كل أسبوع"
     }
   ],
-
   "reports": [
     {
       "date": "2026-12-28",
       "title": "28 دجنبر 2026",
       "sales": 0,
       "lines": [
-        { "type": "publish", "text": "Payhip: 9 منتجات منشورين، PayPal مربوط، المتجر خدام." },
-        { "type": "publish", "text": "Gumroad: 3 منتجات منشورين، الحساب البنكي مربوط." },
-        { "type": "publish", "text": "Ko-fi: 3 منتجات منشورين، PayPal مربوط والدفع خدام." },
-        { "type": "publish", "text": "Pinterest: 17 pin فـ 5 لوحات." },
-        { "type": "block", "text": "Pinterest: الحساب تسد مؤقتا وطلب تبديل كلمة السر — كيتسنا موافقتك." },
-        { "type": "block", "text": "Creative Market: المتجر فالمراجعة، 3-4 أيام." },
-        { "type": "block", "text": "موقع SEO: مازال كنتبناه، ماشي منشور." },
-        { "type": "note", "text": "المبيعات: 0. ما كاين حتى بيعة حتى دابا." }
+        {
+          "type": "publish",
+          "text": "Payhip: 9 منتجات منشورين، PayPal مربوط، المتجر خدام."
+        },
+        {
+          "type": "publish",
+          "text": "Gumroad: 3 منتجات منشورين، الحساب البنكي مربوط."
+        },
+        {
+          "type": "publish",
+          "text": "Ko-fi: 3 منتجات منشورين، PayPal مربوط والدفع خدام."
+        },
+        {
+          "type": "publish",
+          "text": "Pinterest: 17 pin فـ 5 لوحات."
+        },
+        {
+          "type": "publish",
+          "text": "Pinterest: الحساب تحل، 21 pin فـ 6 لوحات والنشر خدام."
+        },
+        {
+          "type": "block",
+          "text": "Creative Market: المتجر فالمراجعة، 3-4 أيام."
+        },
+        {
+          "type": "publish",
+          "text": "موقع SEO: 17 صفحة خدامين على azddine037-byte.github.io/printables."
+        },
+        {
+          "type": "note",
+          "text": "المبيعات: 0. ما كاين حتى بيعة حتى دابا."
+        }
       ]
     }
   ]
