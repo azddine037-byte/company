@@ -1,14 +1,95 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="locked">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b0f16">
 <meta name="robots" content="noindex,nofollow">
 <title>شركة Azddine — مكتب المبيعات</title>
+
+<style>
+html.locked body{overflow:hidden}
+html.locked #app{display:none}
+#lock{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 50% 25%,#182233,#080b11 70%);padding:22px}
+#lock .box{width:100%;max-width:330px;text-align:center}
+#lock .logo{font-size:19px;font-weight:800;color:#e8b44a;letter-spacing:.2px}
+#lock .sub{margin:6px 0 18px;font-size:12.5px;color:#8fa1bd}
+#lock .dots{display:flex;justify-content:center;gap:12px;direction:ltr;margin-bottom:8px}
+#lock .dots i{width:13px;height:13px;border-radius:50%;border:1.5px solid #3a4a63;background:transparent;transition:.15s}
+#lock .dots i.on{background:#e8b44a;border-color:#e8b44a;box-shadow:0 0 10px rgba(232,180,74,.55)}
+#lock .err{min-height:18px;font-size:12px;color:#ef5f6b;margin:2px 0 10px}
+#lock .pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;direction:ltr}
+#lock .pad button{height:58px;border-radius:16px;border:1px solid #243147;background:#141d2b;color:#e8eef8;
+  font-size:21px;font-weight:700;font-family:inherit;cursor:pointer;transition:.1s}
+#lock .pad button:active{background:#1d293b;transform:scale(.97)}
+#lock .pad button.fn{font-size:14px;color:#8fa1bd;background:#0f1724}
+#lock.shake .dots{animation:sh .3s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#lock .foot{margin-top:16px;font-size:10.5px;color:#5d6f88}
+</style>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+
+<div id="lock">
+  <div class="box">
+    <div class="logo">شركة Azddine</div>
+    <div class="sub">دخل الكود باش تحل المكتب</div>
+    <div class="dots" id="lockDots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="err" id="lockErr"></div>
+    <div class="pad" id="lockPad">
+      <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+      <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+      <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+      <button class="fn" data-k="clear">مسح</button><button data-k="0">0</button><button class="fn" data-k="del">⌫</button>
+    </div>
+    <div class="foot">هاد الصفحة خاصة — الكود ديالها عند صاحب الشركة</div>
+  </div>
+</div>
+<script>
+(function(){
+  var HASH='8fqaf66y0xw0', KEY='azdc_ok', lock=document.getElementById('lock');
+  function cyrb53(str,seed){seed=seed||0;var h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;
+    for(var i=0,ch;i<str.length;i++){ch=str.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677);}
+    h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);
+    h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
+    return (4294967296*(2097152+(h2>>>0))+(h1>>>0)).toString(36);}
+  function unlock(){
+    try{sessionStorage.setItem(KEY,'1');}catch(e){}
+    document.documentElement.classList.remove('locked');
+    if(lock&&lock.parentNode)lock.parentNode.removeChild(lock);
+    window.dispatchEvent(new Event('resize'));
+    setTimeout(function(){window.dispatchEvent(new Event('resize'));},250);
+  }
+  var ok=false; try{ok=sessionStorage.getItem(KEY)==='1';}catch(e){}
+  if(ok){unlock();return;}
+  var buf='',dots=document.getElementById('lockDots').children,err=document.getElementById('lockErr');
+  function render(){for(var i=0;i<dots.length;i++){dots[i].className=i<buf.length?'on':'';}}
+  function check(){
+    if(cyrb53('azdc:'+buf)===HASH){unlock();return;}
+    err.textContent='الكود ماشي صحيح، عاود جرب';
+    buf='';render();
+    lock.classList.add('shake');setTimeout(function(){lock.classList.remove('shake');},320);
+  }
+  document.getElementById('lockPad').addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b)return;
+    var k=b.getAttribute('data-k');
+    err.textContent='';
+    if(k==='clear'){buf='';render();return;}
+    if(k==='del'){buf=buf.slice(0,-1);render();return;}
+    if(buf.length>=6)return;
+    buf+=k;render();
+    if(buf.length===6)setTimeout(check,110);
+  });
+  document.addEventListener('keydown',function(e){
+    if(!lock||!lock.parentNode)return;
+    if(/^[0-9]$/.test(e.key)){if(buf.length<6){buf+=e.key;render();if(buf.length===6)setTimeout(check,110);}}
+    else if(e.key==='Backspace'){buf=buf.slice(0,-1);render();}
+  });
+})();
+</script>
 
 <div id="boot" class="boot">كنحمّل المكتب…</div>
 
