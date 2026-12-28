@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0f16">
+<meta name="robots" content="noindex,nofollow">
+<title>شركة Azddine — مكتب المبيعات</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="boot" class="boot">كنحمّل المكتب…</div>
+
+<div id="app" hidden>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <h1 id="companyName">شركة Azddine</h1>
+        <p id="companyTag"></p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat sales"><span class="k">المبيعات</span><b id="statSales">0</b></div>
+      <div class="stat"><span class="k">المواقع</span><b id="statSites">0</b></div>
+      <div class="stat"><span class="k">المنتجات</span><b id="statProducts">0</b></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-office" class="view">
+      <div id="scene" class="scene">
+        <span class="tag" id="sceneTag">مكتب 3D</span>
+      </div>
+      <p class="hint">دوس على الطاولة ولا على الشاشة الكبيرة باش تحل الموقع</p>
+    </section>
+
+    <section id="view-screen" class="view" hidden>
+      <div class="bignums">
+        <div class="bignum"><b id="bnSales">0</b><span>مبيعات اليوم</span></div>
+        <div class="bignum"><b id="bnTotal">0</b><span>مجموع المبيعات</span></div>
+        <div class="bignum"><b id="bnLive">0</b><span>مواقع خدامة</span></div>
+      </div>
+      <div class="card">
+        <h3>الهدف</h3>
+        <div id="goalLabel" class="note" style="margin-top:0"></div>
+        <div class="bar"><i id="goalBar"></i></div>
+        <p id="goalPct"></p>
+      </div>
+      <div class="card">
+        <h3>كل المواقع</h3>
+        <div id="bigScreen" class="grid"></div>
+      </div>
+      <div class="card">
+        <h3>المنتجات (<span id="prodCount">0</span>)</h3>
+        <div id="productList" class="plist"></div>
+        <p class="note">كل منتج عندو صفحة فـ Payhip، واللي عندو نسخة فـ Gumroad و Ko-fi كاين عليها علامة.</p>
+      </div>
+    </section>
+
+    <section id="view-reports" class="view" hidden>
+      <div class="card">
+        <h3>تقرير المواقع</h3>
+        <div id="siteReports"></div>
+      </div>
+      <div class="card">
+        <h3>سجل الأيام</h3>
+        <div id="dailyLog" class="tl"></div>
+      </div>
+    </section>
+
+    <section id="view-team" class="view" hidden>
+      <div class="card">
+        <h3>الفريق</h3>
+        <div id="team"></div>
+        <p class="note">كل واحد مسؤول على موقع واحد. الكلام ديالهم هو الحالة الحقيقية ديال الموقع، ماشي كلام عام.</p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabs">
+    <button data-view="office" class="on"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg></span>المكتب</button>
+    <button data-view="screen"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>الشاشة</button>
+    <button data-view="reports"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>التقارير</button>
+    <button data-view="team"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 11a3 3 0 100-6"/><path d="M17 14.5c2.3.5 4 2.4 4 5.5"/></svg></span>الفريق</button>
+  </nav>
+</div>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="inner" id="sheetInner"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
