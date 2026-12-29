@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0f16">
+<meta name="robots" content="noindex,nofollow">
+<title>شركة Azddine — مكتب المبيعات</title>
+
+<style>
+html.locked body{overflow:hidden}
+html.locked #app{display:none}
+#lock{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 50% 25%,#182233,#080b11 70%);padding:22px}
+#lock .box{width:100%;max-width:330px;text-align:center}
+#lock .logo{font-size:19px;font-weight:800;color:#e8b44a;letter-spacing:.2px}
+#lock .sub{margin:6px 0 18px;font-size:12.5px;color:#8fa1bd}
+#lock .dots{display:flex;justify-content:center;gap:12px;direction:ltr;margin-bottom:8px}
+#lock .dots i{width:13px;height:13px;border-radius:50%;border:1.5px solid #3a4a63;background:transparent;transition:.15s}
+#lock .dots i.on{background:#e8b44a;border-color:#e8b44a;box-shadow:0 0 10px rgba(232,180,74,.55)}
+#lock .err{min-height:18px;font-size:12px;color:#ef5f6b;margin:2px 0 10px}
+#lock .pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;direction:ltr}
+#lock .pad button{height:58px;border-radius:16px;border:1px solid #243147;background:#141d2b;color:#e8eef8;
+  font-size:21px;font-weight:700;font-family:inherit;cursor:pointer;transition:.1s}
+#lock .pad button:active{background:#1d293b;transform:scale(.97)}
+#lock .pad button.fn{font-size:14px;color:#8fa1bd;background:#0f1724}
+#lock.shake .dots{animation:sh .3s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+#lock .foot{margin-top:16px;font-size:10.5px;color:#5d6f88}
+  .anpanel{display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:rtl}
+  .anpanel .anbig{background:rgba(232,180,74,.08);border:1px solid rgba(232,180,74,.25);border-radius:10px;padding:8px 10px}
+  .anpanel .anbig b{display:block;font-size:22px;color:#e8b44a;line-height:1.1}
+  .anpanel .anbig span{font-size:11px;color:#8fa1bd}
+  .anpanel .anlist{grid-column:1 / -1}
+  .anpanel .anlist h4{margin:2px 0 4px;font-size:11.5px;color:#8fa1bd;font-weight:600}
+  .anpanel .anrow{display:flex;justify-content:space-between;gap:8px;font-size:12px;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.06)}
+  .anpanel .anrow span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:78%;direction:ltr;text-align:right}
+  .anpanel .anrow span:last-child{color:#e8b44a;font-variant-numeric:tabular-nums}
+  .anpanel .pshead,.anpanel .psrow{display:grid;grid-template-columns:1.7fr .9fr .7fr .8fr .6fr;gap:5px;align-items:center}
+  .anpanel .pshead{border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:5px;margin-bottom:2px}
+  .anpanel .pshead span{font-size:9.5px;color:#8fa1bd;font-weight:600;text-align:center;white-space:normal;line-height:1.25}
+  .anpanel .pshead .psn{text-align:right}
+  .anpanel .psrow span{font-size:10.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .anpanel .psrow .psn{color:#dfe6f2;direction:ltr;text-align:right}
+  .anpanel .psrow .psv{color:#e8b44a;font-variant-numeric:tabular-nums;text-align:center}
+  .anpanel .anempty{grid-column:1 / -1;font-size:12.5px;color:#8fa1bd;text-align:center;padding:10px 0}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .chips button{background:rgba(232,180,74,.08);border:1px solid rgba(232,180,74,.25);color:#cfe0d6;border-radius:999px;padding:6px 11px;font-size:12.5px;font-family:inherit}
+  .chips button.on{background:#e8b44a;color:#12211b;border-color:#e8b44a;font-weight:700}
+  .chatlog{max-height:46vh;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:2px 0}
+  .chatempty{color:#8fa1bd;font-size:12.5px;text-align:center;padding:14px 0}
+  .bub{max-width:88%;padding:8px 11px;border-radius:12px;font-size:13px;line-height:1.5}
+  .bub.me{align-self:flex-start;background:#1f3a30;color:#e8f0ea;border:1px solid rgba(232,180,74,.25)}
+  .bub.them{align-self:flex-end;background:#101b17;border:1px solid rgba(255,255,255,.08);color:#dfe9e2}
+  .bub .who{display:block;font-size:11px;color:#e8b44a;margin-bottom:3px;font-weight:700}
+  .bub.busy{color:#8fa1bd;font-style:italic}
+  .chatform{display:flex;gap:8px;margin-top:10px}
+  .chatform input{flex:1;background:#0d1713;border:1px solid rgba(255,255,255,.12);color:#eaf0e9;border-radius:10px;padding:10px 12px;font-size:13.5px;font-family:inherit}
+  .chatform button{background:#e8b44a;color:#12211b;border:0;border-radius:10px;padding:0 16px;font-weight:700;font-size:13.5px;font-family:inherit}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<div id="lock">
+  <div class="box">
+    <div class="logo">شركة Azddine</div>
+    <div class="sub">دخل الكود باش تحل المكتب</div>
+    <div class="dots" id="lockDots"><i></i><i></i><i></i><i></i></div>
+    <div class="err" id="lockErr"></div>
+    <div class="pad" id="lockPad">
+      <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+      <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+      <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+      <button class="fn" data-k="clear">مسح</button><button data-k="0">0</button><button class="fn" data-k="del">⌫</button>
+    </div>
+    <div class="foot">هاد الصفحة خاصة — الكود ديالها عند صاحب الشركة</div>
+  </div>
+</div>
+<script>
+(function(){
+  var HASH='1q16shom6g5c0', KEY='azdc_ok', lock=document.getElementById('lock');
+  function cyrb53(str,seed){seed=seed||0;var h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;
+    for(var i=0,ch;i<str.length;i++){ch=str.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677);}
+    h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);
+    h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
+    return (4294967296*(2097152+(h2>>>0))+(h1>>>0)).toString(36);}
+  function unlock(){
+    try{sessionStorage.setItem(KEY,'1');}catch(e){}
+    document.documentElement.classList.remove('locked');
+    if(lock&&lock.parentNode)lock.parentNode.removeChild(lock);
+    window.dispatchEvent(new Event('resize'));
+    setTimeout(function(){window.dispatchEvent(new Event('resize'));},250);
+  }
+  var ok=false; try{ok=sessionStorage.getItem(KEY)==='1';}catch(e){}
+  if(ok){unlock();return;}
+  var buf='',dots=document.getElementById('lockDots').children,err=document.getElementById('lockErr');
+  function render(){for(var i=0;i<dots.length;i++){dots[i].className=i<buf.length?'on':'';}}
+  function check(){
+    if(cyrb53('azdc:'+buf)===HASH){unlock();return;}
+    err.textContent='الكود ماشي صحيح، عاود جرب';
+    buf='';render();
+    lock.classList.add('shake');setTimeout(function(){lock.classList.remove('shake');},320);
+  }
+  document.getElementById('lockPad').addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b)return;
+    var k=b.getAttribute('data-k');
+    err.textContent='';
+    if(k==='clear'){buf='';render();return;}
+    if(k==='del'){buf=buf.slice(0,-1);render();return;}
+    if(buf.length>=4)return;
+    buf+=k;render();
+    if(buf.length===4)setTimeout(check,110);
+  });
+  document.addEventListener('keydown',function(e){
+    if(!lock||!lock.parentNode)return;
+    if(/^[0-9]$/.test(e.key)){if(buf.length<4){buf+=e.key;render();if(buf.length===4)setTimeout(check,110);}}
+    else if(e.key==='Backspace'){buf=buf.slice(0,-1);render();}
+  });
+})();
+</script>
+
+<div id="boot" class="boot">كنحمّل المكتب…</div>
+
+<div id="app" hidden>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <h1 id="companyName">شركة Azddine</h1>
+        <p id="companyTag"></p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat sales"><span class="k">المبيعات</span><b id="statSales">0</b></div>
+      <div class="stat"><span class="k">المواقع</span><b id="statSites">0</b></div>
+      <div class="stat"><span class="k">المنتجات</span><b id="statProducts">0</b></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-office" class="view">
+      <div id="scene" class="scene">
+        <span class="tag" id="sceneTag">مكتب 3D</span>
+      </div>
+      <p class="hint">دوس على الطاولة ولا على الشاشة الكبيرة باش تحل الموقع</p>
+    </section>
+
+    <section id="view-screen" class="view" hidden>
+      <div class="bignums">
+        <div class="bignum"><b id="bnSales">0</b><span>مبيعات اليوم</span></div>
+        <div class="bignum"><b id="bnTotal">0</b><span>مجموع المبيعات</span></div>
+        <div class="bignum"><b id="bnLive">0</b><span>مواقع خدامة</span></div>
+      </div>
+      <div class="card">
+        <h3>الهدف</h3>
+        <div id="goalLabel" class="note" style="margin-top:0"></div>
+        <div class="bar"><i id="goalBar"></i></div>
+        <p id="goalPct"></p>
+      </div>
+      <div class="card" id="analyticsCard">
+        <h3>زيارات موقع printables</h3>
+        <div id="analyticsPanel" class="anpanel"></div>
+        <p id="analyticsFresh" class="note" style="margin:6px 0 0"></p>
+      </div>
+      <div class="card">
+        <h3>كل المواقع</h3>
+        <div id="bigScreen" class="grid"></div>
+      </div>
+      <div class="card">
+        <h3>المنتجات (<span id="prodCount">0</span>)</h3>
+        <div id="productList" class="plist"></div>
+        <p class="note">كل منتج عندو صفحة فـ Payhip، واللي عندو نسخة فـ Gumroad و Ko-fi كاين عليها علامة.</p>
+      </div>
+    </section>
+
+    <section id="view-reports" class="view" hidden>
+      <div class="card">
+        <h3>تقرير المواقع</h3>
+        <div id="siteReports"></div>
+      </div>
+      <div class="card">
+        <h3>سجل الأيام</h3>
+        <div id="dailyLog" class="tl"></div>
+      </div>
+    </section>
+
+
+    <section id="view-chat" class="view" hidden>
+      <div class="card">
+        <h3>دردشة</h3>
+        <p class="note" style="margin-top:0">الموظفين كي جاوبو من المعلومات اللي فـ data.json (الموقع، الأرقام، الخطوة الجاية). ما كيقدروش يديرو أي شي فالمنصات، غير الكلام والنصيحة.</p>
+        <div id="chatPeople" class="chips"></div>
+      </div>
+      <div class="card">
+        <div id="chatLog" class="chatlog">
+          <div class="chatempty">ختار شكون يجاوب، وكتب رسالة.</div>
+        </div>
+        <form id="chatForm" class="chatform" autocomplete="off">
+          <input id="chatInput" type="text" placeholder="كتب رسالة…" aria-label="رسالة" />
+          <button id="chatSend" type="submit">صيفط</button>
+        </form>
+      </div>
+    </section>
+    <section id="view-team" class="view" hidden>
+      <div class="card">
+        <h3>الفريق</h3>
+        <div id="team"></div>
+        <p class="note">كل واحد مسؤول على موقع واحد. الكلام ديالهم هو الحالة الحقيقية ديال الموقع، ماشي كلام عام.</p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabs">
+    <button data-view="office" class="on"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg></span>المكتب</button>
+    <button data-view="screen"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>الشاشة</button>
+    <button data-view="reports"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>التقارير</button>
+    <button data-view="chat"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a8 8 0 01-8 8H8l-5 3 1.6-4.4A8 8 0 1121 12z"/></svg></span>دردشة</button>
+    <button data-view="team"><span class="ti"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 11a3 3 0 100-6"/><path d="M17 14.5c2.3.5 4 2.4 4 5.5"/></svg></span>الفريق</button>
+  </nav>
+</div>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="inner" id="sheetInner"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js?v=5"></script>
+</body>
+</html>
