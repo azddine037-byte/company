@@ -2,12 +2,12 @@
  "meta": {
   "company": "شركة Azddine",
   "tagline": "مكتب المبيعات — كل موقع، كل منتج، كل تقرير",
-  "updated_at": "2026-12-28T19:25:00Z",
-  "updated_label": "28 دجنبر 2026 — 19:25 (UTC)",
+  "updated_at": "2026-12-30T04:30:00Z",
+  "updated_label": "30 دجنبر 2026 — 04:30 (UTC)",
   "currency": "$",
   "sales_total": 0,
   "sales_today": 0,
-  "visits_today": null,
+  "visits_today": 0,
   "goal": {
    "target_usd": 1000,
    "deadline": "2027-01-30",
@@ -313,179 +313,260 @@
  "analytics": {
   "source": "Umami Cloud (cookie-free)",
   "site": "azddine037-byte.github.io/printables",
-  "updated_at": "2026-12-28T22:20:00Z",
-  "updated_label": "28 دجنبر 2026 — 22:20 (UTC)",
-  "visitors_today": 1,
-  "visitors_7d": 1,
+  "updated_at": "2026-12-30T04:25:00Z",
+  "updated_label": "30 دجنبر 2026 — 04:25 (UTC)",
+  "visitors_today": 0,
+  "visitors_7d": 6,
+  "visits_7d": 7,
+  "pageviews_7d": 11,
   "countries": [
    {
     "name": "الولايات المتحدة",
+    "count": 3
+   },
+   {
+    "name": "هولندا",
+    "count": 2
+   },
+   {
+    "name": "المغرب",
     "count": 1
    }
   ],
   "pages": [
    {
     "path": "/printables/",
+    "count": 5
+   },
+   {
+    "path": "/printables/about.html",
     "count": 1
    },
    {
     "path": "/printables/privacy.html",
     "count": 1
+   },
+   {
+    "path": "/printables/coloring-book-seniors.html",
+    "count": 1
+   },
+   {
+    "path": "/printables/vision-board-kit.html",
+    "count": 1
    }
   ],
-  "note": "الأرقام من حساب Umami، كتبان هنا من بعد ما يتقرا الداشبورد."
+  "note": "الأرقام من داشبورد Umami؛ أرقام الزيارات ومشاهدات الصفحات ديال آخر 7 أيام. حدث buy_click ما عطاش بيانات، لذلك ضغطات الشراء غير متوفرة."
  },
  "site_stats": [
   {
    "id": "payhip",
    "name": "Payhip",
-   "views": 50,
+   "views": 51,
    "views_label": "مشاهدات هذا الشهر",
-   "sales": 0,
-   "read_at": "2026-12-28T22:49:00Z",
-   "read_label": "28 دجنبر 2026 — 22:49 (UTC)",
-   "source": "Payhip Analytics"
+   "sales": "0 طلب · $0.00",
+   "orders": 0,
+   "revenue": 0,
+   "read_at": "2026-12-30T04:26:00Z",
+   "read_label": "30 دجنبر 2026 — 04:26 (UTC)",
+   "source": "Payhip Analytics",
+   "note": "هذا الشهر: 51 مشاهدة، 0 طلب، ومبيعات $0.00."
   },
   {
    "id": "gumroad",
    "name": "Gumroad",
    "views": 0,
-   "views_label": "مشاهدات آخر 30 يوم",
-   "sales": 0,
-   "read_at": "2026-12-28T22:49:00Z",
-   "read_label": "28 دجنبر 2026 — 22:49 (UTC)",
-   "source": "Gumroad Analytics"
+   "views_label": "مشاهدات 29 نونبر–29 دجنبر",
+   "sales": "0 مبيعات · $0.00",
+   "orders": 0,
+   "revenue": 0,
+   "read_at": "2026-12-30T04:27:00Z",
+   "read_label": "30 دجنبر 2026 — 04:27 (UTC) · الفترة: 29 نونبر–29 دجنبر",
+   "source": "Gumroad Analytics",
+   "note": "الفترة المعروضة فداشبورد Gumroad: 29 نونبر حتى 29 دجنبر 2026 UTC."
   },
   {
    "id": "kofi",
    "name": "Ko-fi",
    "views": null,
    "views_label": "",
-   "sales": null,
-   "read_at": "2026-12-28T22:50:00Z",
-   "read_label": "28 دجنبر 2026 — 22:50 (UTC)",
-   "source": "Ko-fi",
-   "note": "الداشبورد ما تحلاش"
-  },
-  {
-   "id": "creativemarket",
-   "name": "Creative Market",
-   "views": null,
-   "views_label": "",
-   "sales": null,
-   "read_at": "2026-12-28T22:50:00Z",
-   "read_label": "28 دجنبر 2026 — 22:50 (UTC)",
-   "source": "Creative Market",
-   "note": "0 منتج، فالمراجعة"
+   "sales": 0,
+   "orders": 0,
+   "read_at": "2026-12-30T04:28:00Z",
+   "read_label": "30 دجنبر 2026 — 04:28 (UTC)",
+   "source": "Ko-fi Payments & orders",
+   "note": "ما كايناش معاملات؛ مشاهدات المتجر ما تقراتش."
   },
   {
    "id": "seo",
    "name": "موقع printables",
-   "views": 1,
+   "views": 0,
    "views_label": "زوار اليوم (Umami)",
    "sales": null,
-   "read_at": "2026-12-28T22:20:00Z",
-   "read_label": "28 دجنبر 2026 — 22:20 (UTC)",
+   "read_at": "2026-12-30T04:25:00Z",
+   "read_label": "30 دجنبر 2026 — 04:25 (UTC)",
    "source": "Umami Cloud"
   }
  ],
  "product_stats": {
-  "read_at": "2026-12-29T07:52:00Z",
-  "read_label": "29 دجنبر 2026 — 07:52 (UTC)",
-  "source_views": "Umami Cloud — عدد مشاهدات صفحة المنتج فموقع printables",
-  "source_clicks": "Umami Cloud — حدث buy_click (تسجل من 29 دجنبر 2026)",
-  "source_store": "Payhip — Products list (views/orders/sales لكل منتج)",
-  "note": "مشاهدات الصفحة وضغطات الشراء بداو كيتسجلو من 29 دجنبر 2026، داكشي لي قبل ما محسوبش. الأرقام ديال الستور من Payhip. Gumroad: 0 مشاهدات و0 مبيعات على الستور كامل. Ko-fi: ما كيعطيش مشاهدات لكل منتج.",
+  "read_at": "2026-12-30T04:28:00Z",
+  "read_label": "30 دجنبر 2026 — Umami 04:25، Payhip 04:26، Gumroad 04:27، Ko-fi 04:28 (UTC)",
+  "source_views": "Umami Cloud — مشاهدات صفحة المنتج؛ اللي ما بانش فـ Top 5 غير متوفر",
+  "source_clicks": "Umami Cloud — حدث buy_click، البيانات غير متوفرة",
+  "source_store": "Payhip Products list — المشاهدات والطلبات والمبيعات لكل منتج",
+  "note": "Umami: buy_click غير متوفر؛ مشاهدات الصفحة باينة غير للصفحات اللي ظهرت فـ Top 5. Payhip: كل منتج عندو 0 طلب و$0.00 مبيعات. Gumroad: Planner وCalendar وGoals Workbook، كل واحد 0 مشاهدة و0 مبيعات ($0.00). Ko-fi: نفس 3 المنتجات، كل واحد 0 مبيعات؛ مشاهدات كل منتج غير متوفرة.",
   "items": [
    {
     "id": "vision-board-kit",
     "name": "2027 Vision Board Kit",
     "page": "/printables/vision-board-kit.html",
-    "page_views": 0,
-    "buy_clicks": 0,
+    "page_views": 1,
+    "buy_clicks": null,
     "store": "Payhip",
     "store_views": 0,
-    "store_sales": 0
+    "store_sales": 0,
+    "store_orders": 0,
+    "store_revenue": 0,
+    "gumroad_views": null,
+    "gumroad_sales": null,
+    "gumroad_revenue": null,
+    "kofi_views": null,
+    "kofi_sales": null
    },
    {
     "id": "2027-planner",
     "name": "2027 Planner",
     "page": "/printables/2027-planner.html",
-    "page_views": 0,
-    "buy_clicks": 0,
+    "page_views": null,
+    "buy_clicks": null,
     "store": "Payhip",
     "store_views": 1,
-    "store_sales": 0
+    "store_sales": 0,
+    "store_orders": 0,
+    "store_revenue": 0,
+    "gumroad_views": 0,
+    "gumroad_sales": 0,
+    "gumroad_revenue": 0,
+    "kofi_views": null,
+    "kofi_sales": 0
    },
    {
     "id": "2027-calendar",
     "name": "2027 Calendar",
     "page": "/printables/2027-calendar.html",
-    "page_views": 0,
-    "buy_clicks": 0,
+    "page_views": null,
+    "buy_clicks": null,
     "store": "Payhip",
     "store_views": 0,
-    "store_sales": 0
+    "store_sales": 0,
+    "store_orders": 0,
+    "store_revenue": 0,
+    "gumroad_views": 0,
+    "gumroad_sales": 0,
+    "gumroad_revenue": 0,
+    "kofi_views": null,
+    "kofi_sales": 0
    },
    {
     "id": "baby-shower-games-bundle",
     "name": "Baby Shower Games Bundle",
     "page": "/printables/baby-shower-games-bundle.html",
-    "page_views": 0,
-    "buy_clicks": 0,
+    "page_views": null,
+    "buy_clicks": null,
     "store": "Payhip",
     "store_views": 1,
-    "store_sales": 0
+    "store_sales": 0,
+    "store_orders": 0,
+    "store_revenue": 0,
+    "gumroad_views": null,
+    "gumroad_sales": null,
+    "gumroad_revenue": null,
+    "kofi_views": null,
+    "kofi_sales": null
    },
    {
     "id": "arabic-budget-planner",
     "name": "Arabic Budget Planner",
     "page": "/printables/arabic-budget-planner.html",
-    "page_views": 0,
-    "buy_clicks": 0,
+    "page_views": null,
+    "buy_clicks": null,
     "store": "Payhip",
     "store_views": 4,
-    "store_sales": 0
+    "store_sales": 0,
+    "store_orders": 0,
+    "store_revenue": 0,
+    "gumroad_views": null,
+    "gumroad_sales": null,
+    "gumroad_revenue": null,
+    "kofi_views": null,
+    "kofi_sales": null
    },
    {
     "id": "coloring-book-seniors",
     "name": "Large Print Coloring Book",
     "page": "/printables/coloring-book-seniors.html",
     "page_views": 1,
-    "buy_clicks": 0,
+    "buy_clicks": null,
     "store": "Payhip",
     "store_views": 9,
-    "store_sales": 0
+    "store_sales": 0,
+    "store_orders": 0,
+    "store_revenue": 0,
+    "gumroad_views": null,
+    "gumroad_sales": null,
+    "gumroad_revenue": null,
+    "kofi_views": null,
+    "kofi_sales": null
    },
    {
     "id": "one-page-vision-board",
     "name": "2027 Year on One Page",
     "page": "/printables/one-page-vision-board.html",
-    "page_views": 0,
-    "buy_clicks": 0,
+    "page_views": null,
+    "buy_clicks": null,
     "store": "Payhip",
     "store_views": 0,
-    "store_sales": 0
+    "store_sales": 0,
+    "store_orders": 0,
+    "store_revenue": 0,
+    "gumroad_views": null,
+    "gumroad_sales": null,
+    "gumroad_revenue": null,
+    "kofi_views": null,
+    "kofi_sales": null
    },
    {
     "id": "2027-goals-workbook",
     "name": "2027 Goals Workbook",
     "page": "/printables/2027-goals-workbook.html",
-    "page_views": 0,
-    "buy_clicks": 0,
+    "page_views": null,
+    "buy_clicks": null,
     "store": "Payhip",
     "store_views": 0,
-    "store_sales": 0
+    "store_sales": 0,
+    "store_orders": 0,
+    "store_revenue": 0,
+    "gumroad_views": 0,
+    "gumroad_sales": 0,
+    "gumroad_revenue": 0,
+    "kofi_views": null,
+    "kofi_sales": 0
    },
    {
     "id": "2027-complete-set",
     "name": "The 2027 Complete Set",
     "page": "/printables/2027-complete-set.html",
-    "page_views": 0,
-    "buy_clicks": 0,
+    "page_views": null,
+    "buy_clicks": null,
     "store": "Payhip",
     "store_views": 1,
-    "store_sales": 0
+    "store_sales": 0,
+    "store_orders": 0,
+    "store_revenue": 0,
+    "gumroad_views": null,
+    "gumroad_sales": null,
+    "gumroad_revenue": null,
+    "kofi_views": null,
+    "kofi_sales": null
    }
   ]
  }
