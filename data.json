@@ -2,8 +2,8 @@
  "meta": {
   "company": "شركة Azddine",
   "tagline": "مكتب المبيعات — كل موقع، كل منتج، كل تقرير",
-  "updated_at": "2026-12-31T05:14:51Z",
-  "updated_label": "31 دجنبر 2026 — 05:14 (UTC)",
+  "updated_at": "2027-01-02T04:26:25Z",
+  "updated_label": "2 يناير 2027 — 04:26 (UTC)",
   "currency": "$",
   "sales_total": 0,
   "sales_today": 0,
@@ -313,12 +313,12 @@
  "analytics": {
   "source": "Umami Cloud (cookie-free)",
   "site": "azddine037-byte.github.io/printables",
-  "updated_at": "2026-12-31T05:06:25Z",
-  "updated_label": "31 دجنبر 2026 — 05:06 (UTC)",
+  "updated_at": "2027-01-02T04:23:40Z",
+  "updated_label": "2 يناير 2027 — 04:23 (UTC)",
   "visitors_today": 1,
-  "visitors_7d": 7,
-  "visits_7d": 8,
-  "pageviews_7d": 12,
+  "visitors_7d": 8,
+  "visits_7d": 9,
+  "pageviews_7d": 13,
   "countries": [
    {
     "name": "الولايات المتحدة",
@@ -333,6 +333,10 @@
     "count": 1
    },
    {
+    "name": "فنلندا",
+    "count": 1
+   },
+   {
     "name": "المغرب",
     "count": 1
    }
@@ -340,15 +344,7 @@
   "pages": [
    {
     "path": "/printables/",
-    "count": 6
-   },
-   {
-    "path": "/printables/about.html",
-    "count": 1
-   },
-   {
-    "path": "/printables/privacy.html",
-    "count": 1
+    "count": 7
    },
    {
     "path": "/printables/coloring-book-seniors.html",
@@ -357,36 +353,44 @@
    {
     "path": "/printables/vision-board-kit.html",
     "count": 1
+   },
+   {
+    "path": "/printables/about.html",
+    "count": 1
+   },
+   {
+    "path": "/printables/privacy.html",
+    "count": 1
    }
   ],
-  "note": "آخر 7 أيام: 7 زوار، 8 زيارات، و12 مشاهدة صفحة. صفوف المسارات فيها عدد الزوار لكل مسار، ماشي مشاهدات الصفحات. buy_click غير متوفر."
+  "note": "آخر 7 أيام: 8 زوار، 9 زيارات، و13 مشاهدة صفحة. /printables/ فيه 7 زوار، وصفوف المسارات فيها عدد الزوار لكل مسار ماشي مشاهدات الصفحات. آخر 24 ساعة: زائر واحد. جدول الأحداث ما عطاش بيانات؛ buy_click غير متوفر."
  },
  "site_stats": [
   {
    "id": "payhip",
    "name": "Payhip",
-   "views": 51,
-   "views_label": "مشاهدات هذا الشهر",
+   "views": 0,
+   "views_label": "مشاهدات يناير حتى 2 يناير",
    "sales": "0 طلب · $0.00",
    "orders": 0,
    "revenue": 0,
-   "read_at": "2026-12-31T05:08:03Z",
-   "read_label": "31 دجنبر 2026 — 05:08 (UTC)",
+   "read_at": "2027-01-02T04:24:56Z",
+   "read_label": "2 يناير 2027 — 04:24 (UTC)",
    "source": "Payhip Analytics",
-   "note": "هذا الشهر حتى 31 دجنبر: 51 مشاهدة، 0 طلب، $0.00. آخر 7 أيام: 41 مشاهدة، 0 طلب، $0.00."
+   "note": "يناير (1–2 يناير): 0 مشاهدة، 0 طلب، $0.00. آخر 7 أيام (26 دجنبر–2 يناير): 41 مشاهدة، 0 طلب، $0.00."
   },
   {
    "id": "gumroad",
    "name": "Gumroad",
    "views": 0,
-   "views_label": "مشاهدات 30 نونبر–30 دجنبر",
+   "views_label": "مشاهدات 26 دجنبر–1 يناير (UTC)",
    "sales": "0 مبيعات · $0.00",
    "orders": 0,
    "revenue": 0,
-   "read_at": "2026-12-31T05:12:15Z",
-   "read_label": "31 دجنبر 2026 — 05:12 (UTC) · الفترة: 30 نونبر–30 دجنبر",
+   "read_at": "2027-01-02T04:25:26Z",
+   "read_label": "2 يناير 2027 — 04:25 (UTC) · الفترة: 26 دجنبر–1 يناير",
    "source": "Gumroad Analytics",
-   "note": "30 نونبر–30 دجنبر 2026 UTC: 0 مشاهدة، 0 مبيعات، $0.00. منتجات Gumroad الثلاثة: 0 مشاهدة و0 مبيعات لكل منتج."
+   "note": "26 دجنبر 2026–1 يناير 2027 UTC: 0 مشاهدة، 0 مبيعات، $0.00. لا توجد بيانات checkout للمنتجات ولا طلبات مدفوعة خلال الفترة."
   },
   {
    "id": "kofi",
@@ -395,10 +399,10 @@
    "views_label": "مشاهدات صفحة Ko-fi، الفترة غير معروضة",
    "sales": 0,
    "orders": 0,
-   "read_at": "2026-12-31T05:10:54Z",
-   "read_label": "31 دجنبر 2026 — 05:10 (UTC)",
-   "source": "Ko-fi dashboard + Shop Orders",
-   "note": "الداشبورد كيبين 2 مشاهدات للصفحة بلا فترة محددة؛ صفحة الطلبات كتقول ما كايناش طلبات. مشاهدات كل منتج غير متوفرة."
+   "read_at": "2027-01-02T04:26:25Z",
+   "read_label": "2 يناير 2027 — 04:26 (UTC)",
+   "source": "Ko-fi dashboard + Payments & orders",
+   "note": "الداشبورد كيبين 2 مشاهدات للصفحة بلا فترة محددة. صفحة Payments & orders ما فيها حتى معاملة؛ مشاهدات كل منتج غير متوفرة."
   },
   {
    "id": "seo",
@@ -413,12 +417,12 @@
   }
  ],
  "product_stats": {
-  "read_at": "2026-12-31T05:12:57Z",
-  "read_label": "31 دجنبر 2026 — Umami 05:06، Payhip 05:12، Gumroad 05:12، Ko-fi 05:10 (UTC)",
+  "read_at": "2027-01-02T04:26:25Z",
+  "read_label": "2 يناير 2027 — Umami 04:23، Payhip 04:24، Gumroad 04:25، Ko-fi 04:26 (UTC)",
   "source_views": "Umami: جدول المسارات كيعرض الزوار، ماشي مشاهدات الصفحة؛ مشاهدات صفحات المنتجات غير متوفرة.",
-  "source_clicks": "Umami: حدث buy_click ما عطاش بيانات؛ غير متوفر.",
-  "source_store": "Payhip Analytics للمشاهدات والطلبات والمبيعات لكل منتج (آخر 7 أيام)؛ Gumroad Analytics لكل منتج (30 نونبر–30 دجنبر)؛ Ko-fi Shop Orders.",
-  "note": "Umami: 12 مشاهدة صفحة للموقع فآخر 7 أيام؛ الزوار لكل مسار ماشي مشاهدات، لذلك مشاهدات صفحات المنتجات وbuy_click غير متوفرة. Payhip: أرقام المشاهدات والطلبات والمبيعات لكل منتج من 24–31 دجنبر. Gumroad: Planner وCalendar وGoals Workbook، كل واحد 0 مشاهدة و0 مبيعات ($0.00) من 30 نونبر–30 دجنبر. Ko-fi: نفس المنتجات 0 مبيعات؛ مشاهدات كل منتج غير متوفرة.",
+  "source_clicks": "Umami: جدول الأحداث بلا بيانات؛ buy_click غير متوفر.",
+  "source_store": "Payhip Analytics للمشاهدات والطلبات والمبيعات لكل منتج (آخر 7 أيام)؛ Gumroad Analytics (26 دجنبر–1 يناير UTC)؛ Ko-fi Payments & orders (ما كايناش معاملات)، بلا مشاهدات على مستوى المنتج.",
+  "note": "Umami: 13 مشاهدة صفحة للموقع فآخر 7 أيام؛ الزوار لكل مسار ماشي مشاهدات، ومشاهدات صفحات المنتجات وbuy_click غير متوفرة. Payhip: مشاهدات المنتجات من 26 دجنبر–2 يناير، 0 طلب و$0 لكل منتج. Gumroad: المنتجات الثلاثة 0 مشاهدات checkout و0 مبيعات من 26 دجنبر–1 يناير UTC. Ko-fi: ما كايناش معاملات ظاهرة؛ مشاهدات كل منتج غير متوفرة.",
   "items": [
    {
     "id": "vision-board-kit",
